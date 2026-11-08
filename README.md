@@ -16,7 +16,7 @@ Computer Science student at Singidunum University (expected 2027) focused on bui
 
 ### 🚀 Featured Projects
 
-**[DNSSECretary 2026](https://github.com/tomovicj/dnssecretary)** | *Java 21, Javalin, React, Docker*
+**[DNSSECretary 2026](https://github.com/milosmarinkovic1/dnssecretary)** | *Java 21, Javalin, React, Docker*
 > A web application that detects, explains, and automatically fixes DNSSEC misconfigurations. Built during a hackathon, recognized in the top 10 out of 60+ teams.
 
 **[Full-Stack Fitness Application](https://github.com/milosmarinkovic1/Fitness-app-2026)** | *Spring Boot, Vue 3, PostgreSQL, Docker*
