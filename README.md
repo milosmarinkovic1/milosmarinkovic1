@@ -15,6 +15,20 @@ Computer Science student at Singidunum University (expected 2027) focused on bui
 
 ---
 
+## Experience
+
+**Network Administration Intern**, Vinča Institute of Nuclear Sciences, Computer and Network Services
+Dec 2026 – Jan 2027 
+
+Hands-on work on the Institute's production network infrastructure, covering:
+
+- Network documentation (IPAM, CMDB, topology) and VLAN-segmented network architecture
+- Network monitoring with PRTG, alert analysis and technical support (ticketing)
+- L2/L3 device configuration, VLAN segmentation and ACL-based access control
+- Traffic analysis, troubleshooting, and a final project proposing improvements to a selected network segment
+
+---
+
 ## Featured Projects
 
 ### [DNSSECretary 2026](https://github.com/milosmarinkovic1/dnssecretary)
